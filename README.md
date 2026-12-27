@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 397 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 398 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -308,6 +308,7 @@ _Native desktop apps and GUI frameworks._
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental port of sbar, the macOS status bar.
 - [splatter](https://github.com/ChiefAnthony/splatter) - App launcher for macOS.
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental port of stags, a window tagging daemon for macOS.
+- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT. ([demo](https://traylit.pranshubasak.site))
 - [Vein (TryWorld2026)](https://github.com/TryWorld2026/vein) - Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface.
 - [vena](https://github.com/odonckers/vena) - Rewrite of the Spaceman macOS tiling window manager.
 - [venule](https://github.com/ojwow/venule) - Read-only Kubernetes desktop viewer for Linux with replica history and no Prometheus requirement.

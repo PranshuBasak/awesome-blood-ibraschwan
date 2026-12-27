@@ -2406,6 +2406,13 @@
   "desc": "Experimental port of stags, a window tagging daemon for macOS."
  },
  {
+  "name": "Traylit",
+  "url": "https://github.com/PranshuBasak/Traylit",
+  "cat": "desktop",
+  "demo": "https://traylit.pranshubasak.site",
+  "desc": "Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
+ },
+ {
   "name": "WikiD",
   "url": "https://github.com/t0dorakis/wikid",
   "cat": "agents",
