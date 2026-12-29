@@ -2678,5 +2678,12 @@
   "url": "https://github.com/v2nt/bleedability",
   "cat": "formats",
   "desc": "Extracts the main article from an HTML page as Markdown, text, HTML or JSON, ported from Mozilla Readability."
+ },
+ {
+  "name": "Galaxy Link",
+  "url": "https://github.com/Nainish-Rai/galaxy-link",
+  "cat": "desktop",
+  "video_url": "https://x.com/Nain1sh/status/2137843836634505664",
+  "desc": "Mac menu bar app and Android app that share the clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac."
  }
 ]

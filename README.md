@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 424 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 425 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -307,6 +307,7 @@ _Native desktop apps and GUI frameworks._
 - [clottr](https://github.com/maria-rcks/clottr) - Small screenshot tool for the Mac.
 - [Cooktop](https://github.com/ncecil/omarchy-cooktop) - Omarchy bar widget showing CPU, RAM, GPU and I/O history by worktree and app, built with Blood and QML.
 - [dev-island](https://github.com/ayoub-bahadda/dev-island) - macOS Dynamic Island-style notch widget for developers showing open ports, Spotify, CPU and memory, and coding agent status.
+- [Galaxy Link](https://github.com/Nainish-Rai/galaxy-link) - Mac menu bar app and Android app that share the clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac. ([video](https://x.com/Nain1sh/status/2137843836634505664))
 - [Glimpse](https://github.com/ExtraBinoss/Glimpse) - Native file previewer for GNOME Files that shows images, PDFs, video and 3D models and edits text in place.
 - [Ichor](https://github.com/flazouh/ichor) - Design system for native desktop apps with 221 components in dark and light themes; early and tested on macOS.
 - [macsweep](https://github.com/muthhukumar/macsweep-blood) - Native macOS disk cleaner.
