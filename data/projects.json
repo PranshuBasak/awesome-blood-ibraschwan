@@ -2691,5 +2691,17 @@
   "url": "https://github.com/z99wE/BloodVessel",
   "cat": "systems",
   "desc": "Container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256 and verified rootfs assembly, without a daemon."
+ },
+ {
+  "name": "Trauma",
+  "url": "https://github.com/davidsmorais/trauma",
+  "cat": "media",
+  "desc": "Meeting recorder for Linux and Windows 11 that transcribes, labels speakers and writes summaries on your computer, saved as Markdown."
+ },
+ {
+  "name": "VeinExplorer",
+  "url": "https://github.com/davidsmorais/vein",
+  "cat": "desktop",
+  "desc": "Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux."
  }
 ]
