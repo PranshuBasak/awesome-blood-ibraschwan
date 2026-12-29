@@ -2685,5 +2685,11 @@
   "cat": "desktop",
   "video_url": "https://x.com/Nain1sh/status/2137843836634505664",
   "desc": "Mac menu bar app and Android app that share the clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac."
+ },
+ {
+  "name": "BloodVessel",
+  "url": "https://github.com/z99wE/BloodVessel",
+  "cat": "systems",
+  "desc": "Container engine written in Blood: content-addressed blob store, OCI image verification, streaming SHA-256 and verified rootfs assembly, without a daemon."
  }
 ]
