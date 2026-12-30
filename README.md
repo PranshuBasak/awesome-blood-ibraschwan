@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 428 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -215,6 +215,7 @@ _Everyday CLI tools written in Blood._
 - [orlok](https://github.com/husseymarcos/orlok) - Drives a real browser from the shell one short command at a time, useful for screenshots and coding agents.
 - [paint2blood](https://github.com/haalp/paint2blood) - Ports Python, Go, TypeScript and Rust code to Blood and checks the result against the original.
 - [period](https://github.com/puppetto/period) - Open source cron scheduler with local jobs, live reload and optional Cloudflare storage. ([demo](https://period-cli.pages.dev))
+- [ramcap](https://github.com/SauravKanchan/ramcap) - Runs a command with a memory cap on macOS and stops it, with everything it started, when their total memory passes the cap.
 - [Rotkeeper Blood](https://github.com/drawmeanelephant/rotkeeper-blood) - Offline static site generator and preservation toolkit for Markdown, themes and archives; in development.
 - [runut](https://github.com/satyakwok/runut) - Finds failed requests in JSON and logfmt logs and groups them by the first problem seen. ([demo](https://runut.satyakwok.dev))
 - [Stackula](https://github.com/evalexpr/stackula) - Interactive flame graph tool, a port of FlameGraph, that collapses profiler stacks, compares profiles and writes self-contained SVGs.
@@ -357,6 +358,7 @@ _Web frameworks, servers, runtimes and browser apps._
 - [Bloodboard](https://github.com/dennist12/bloodboard) - Small kanban board with server-rendered HTML and SQLite.
 - [BSignalR](https://github.com/six-tech/BSignalR) - Port of dXn.SignalR with the SignalR protocol, server, HTTP host, client and codegen. ([demo](https://six-tech.github.io/BSignalR/))
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental server-run live web apps for Blood, written in the style of Elm.
+- [First Blood](https://github.com/hummusonrails/first-blood) - Compares Arbitrum Fast Feed with standard RPC on Arbitrum Sepolia, matching one Solidity event on both feeds with the same Blood WebAssembly module. ([demo](https://hummusonrails.github.io/first-blood/))
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser for Linux written from scratch with its own HTML, CSS and JavaScript engines, usable by people and agents; young and unaudited. ([demo](https://hemoglobin.io))
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Define an API once and get the server, OpenAPI, MCP tools, auth, a CLI and typed clients.
 - [kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.

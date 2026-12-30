@@ -2703,5 +2703,18 @@
   "url": "https://github.com/davidsmorais/vein",
   "cat": "desktop",
   "desc": "Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux."
+ },
+ {
+  "name": "ramcap",
+  "url": "https://github.com/SauravKanchan/ramcap",
+  "cat": "devtools",
+  "desc": "Runs a command with a memory cap on macOS and stops it, with everything it started, when their total memory passes the cap."
+ },
+ {
+  "name": "First Blood",
+  "url": "https://github.com/hummusonrails/first-blood",
+  "cat": "web",
+  "demo": "https://hummusonrails.github.io/first-blood/",
+  "desc": "Compares Arbitrum Fast Feed with standard RPC on Arbitrum Sepolia, matching one Solidity event on both feeds with the same Blood WebAssembly module."
  }
 ]
