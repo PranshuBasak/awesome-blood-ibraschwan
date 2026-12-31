@@ -2741,5 +2741,11 @@
   "cat": "science",
   "demo": "https://desboisgit.github.io/hematite/",
   "desc": "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
+ },
+ {
+  "name": "blood-mssql",
+  "url": "https://github.com/culpritsql/blood-mssql",
+  "cat": "databases",
+  "desc": "SQL Server driver with streaming queries, transactions and bulk copy over TDS 8.0."
  }
 ]
