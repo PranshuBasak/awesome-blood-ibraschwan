@@ -2728,5 +2728,11 @@
   "url": "https://github.com/codeceptjs/bloodcept",
   "cat": "devtools",
   "desc": "JavaScript test runner with Blood Browser included."
+ },
+ {
+  "name": "Bleed-Git",
+  "url": "https://github.com/duketopceo/bleed-git",
+  "cat": "devtools",
+  "desc": "Git-compatible version control engine written only in Blood, without C code or FFI."
  }
 ]
