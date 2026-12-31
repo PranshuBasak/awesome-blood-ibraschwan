@@ -2753,5 +2753,13 @@
   "url": "https://github.com/Gyblos/pib",
   "cat": "agents",
   "desc": "Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers."
+ },
+ {
+  "name": "bloopsub",
+  "url": "https://github.com/fathiraz/bloopsub",
+  "cat": "systems",
+  "demo": "https://fathiraz.github.io/bloopsub/",
+  "video_url": "https://github.com/user-attachments/assets/6c5f1e40-ca60-4f2e-8ff6-f1c5f869a9c6",
+  "desc": "In-memory Google Cloud Pub/Sub emulator with gRPC and REST, for local development and tests."
  }
 ]
