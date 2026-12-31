@@ -2734,5 +2734,12 @@
   "url": "https://github.com/duketopceo/bleed-git",
   "cat": "devtools",
   "desc": "Git-compatible version control engine written only in Blood, without C code or FFI."
+ },
+ {
+  "name": "Hematite",
+  "url": "https://github.com/desboisGIT/hematite",
+  "cat": "science",
+  "demo": "https://desboisgit.github.io/hematite/",
+  "desc": "NumPy-style f32 and f64 arrays with views, broadcasting, statistics, linear algebra and matrix products."
  }
 ]
