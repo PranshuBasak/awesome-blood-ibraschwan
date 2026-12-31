@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 437 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 440 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -351,6 +351,7 @@ _iOS and Android apps and frameworks._
 _Web frameworks, servers, runtimes and browser apps._
 
 - [25 states](https://github.com/RVYNP/25-states) - Interactive web page showing 59 US House districts as throwable stickers, with physics written in Blood. ([demo](https://25-states.election-crossover.workers.dev))
+- [actions-view](https://github.com/abhishekpcnair/actions-view) - Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one. ([demo](https://abhishekpcnair.github.io/actions-view/))
 - [Artery](https://github.com/DavideCarvalho/artery) - Batteries-included application framework with controllers, ORM, HTTP server, auth, sessions, caching, workflows and observability modules. ([demo](https://davidecarvalho.github.io/artery/))
 - [BLADE](https://github.com/ryuzcorp/blade) - Proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps with KV, queues and cron.
 - [blood-datastar](https://github.com/logres-io/blood-datastar) - Experimental, unofficial Datastar server SDK that updates pages with HTML and signals over Blood's http package.
@@ -360,12 +361,14 @@ _Web frameworks, servers, runtimes and browser apps._
 - [blood-web](https://github.com/adonm/blood-web) - Modular web engine workspace covering HTML, CSS, layout, paint, JavaScript, storage and a headless browser in pure Blood.
 - [Bloodboard](https://github.com/dennist12/bloodboard) - Small kanban board with server-rendered HTML and SQLite.
 - [BSignalR](https://github.com/six-tech/BSignalR) - Port of dXn.SignalR with the SignalR protocol, server, HTTP host, client and codegen. ([demo](https://six-tech.github.io/BSignalR/))
+- [compose-view](https://github.com/abhishekpcnair/compose-view) - Draws a docker-compose.yml as a wiring diagram in the browser and marks port clashes, missing names and exposed databases. ([demo](https://abhishekpcnair.github.io/compose-view/))
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental server-run live web apps for Blood, written in the style of Elm.
 - [First Blood](https://github.com/hummusonrails/first-blood) - Compares Arbitrum Fast Feed with standard RPC on Arbitrum Sepolia, matching one Solidity event on both feeds with the same Blood WebAssembly module. ([demo](https://hummusonrails.github.io/first-blood/))
 - [Hemoglobin](https://github.com/G-man3207/Hemoglobin) - Web browser for Linux written from scratch with its own HTML, CSS and JavaScript engines, usable by people and agents; young and unaudited. ([demo](https://hemoglobin.io))
 - [hyper-blood](https://github.com/tunnckoCoreHQ/hyper-blood) - Define an API once and get the server, OpenAPI, MCP tools, auth, a CLI and typed clients.
 - [kardio](https://github.com/dzmitrys-dev/kardio) - Pre-alpha web framework with an HTTP server, app scaffolding, code generators and contract checks that suggest patches.
 - [lifedashboard](https://github.com/arianjinx/lifedashboard) - Archived to-do and journal app for web and macOS, built as an experiment in writing a real app in Blood.
+- [log-view](https://github.com/abhishekpcnair/log-view) - Opens large log files in a browser tab without uploading them, with search, level filters and a timeline of errors. ([demo](https://abhishekpcnair.github.io/log-view/))
 - [QR Code Studio](https://github.com/Den1zzDev/qr.den1zz.dev) - Client-side QR code generator and PWA compiled to WebAssembly. ([demo](https://qr.den1zz.dev))
 - [The Bloodpress](https://github.com/BenMcH/bloodpress) - Local-first single-user daily newspaper and command center shipped as one native binary and an installable PWA.
 - [vein (ferdiunal)](https://github.com/ferdiunal/vein) - Web framework written in Blood.
