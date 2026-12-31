@@ -2782,5 +2782,51 @@
   "cat": "web",
   "demo": "https://abhishekpcnair.github.io/actions-view/",
   "desc": "Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one."
+ },
+ {
+  "name": "tfscan-blood",
+  "url": "https://github.com/shramanb113/tfscan-blood",
+  "cat": "security",
+  "desc": "Runs 375 of checkov's AWS Terraform checks from a single Blood binary, with a pre-commit hook and a GitHub Action."
+ },
+ {
+  "name": "blood-embedded",
+  "url": "https://github.com/Saie12/blood-embedded",
+  "cat": "platform",
+  "demo": "https://saie12.github.io/blood-embedded/",
+  "desc": "Bare-metal embedded toolkit with a HAL, a host simulator and STM32 NUCLEO-F446RE examples, using LLVM IR retargeting."
+ },
+ {
+  "name": "BloodmarQ",
+  "url": "https://github.com/SwonDev/BloodmarQ",
+  "cat": "desktop",
+  "demo": "https://swondev.github.io/BloodmarQ/",
+  "desc": "Native macOS bookmark manager with search by meaning on the Mac itself and MCP tools for agents."
+ },
+ {
+  "name": "Flodd",
+  "url": "https://github.com/herox215/flodd",
+  "cat": "desktop",
+  "demo": "https://flodd.dev",
+  "desc": "UI framework that runs one Blood app on Android, iPhone, the web, macOS, Linux and in the terminal, with tests that play the app."
+ },
+ {
+  "name": "Everyday scripts for beginners",
+  "url": "https://github.com/drunk-kraken/everyday-scripts-for-beginners",
+  "cat": "learning",
+  "desc": "Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words."
+ },
+ {
+  "name": "dexpaprika-sdk-blood",
+  "url": "https://github.com/coinpaprika/dexpaprika-sdk-blood",
+  "cat": "networking",
+  "desc": "Official SDK for the DexPaprika API, with pools, tokens, candles and live price streams from decentralized exchanges."
+ },
+ {
+  "name": "Drip",
+  "url": "https://github.com/kriai/drip",
+  "cat": "desktop",
+  "video_url": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4",
+  "desc": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself."
  }
 ]

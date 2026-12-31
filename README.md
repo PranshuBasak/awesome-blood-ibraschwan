@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 440 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 447 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -82,6 +82,7 @@ _Courses, books, guides and runnable examples for learning Blood._
 - [blood-samples](https://github.com/closetheloop-dev/blood-samples) - Sample programs aimed at TypeScript and Rust developers.
 - [blood-seekho](https://github.com/TheAakashSingh/blood-seekho) - Tutorial for learning Blood in Hindi. ([demo](https://blood-seekho.vercel.app))
 - [bloodlings](https://github.com/mcncl/bloodlings) - Small exercises for learning Blood step by step.
+- [Everyday scripts for beginners](https://github.com/drunk-kraken/everyday-scripts-for-beginners) - Beginner script templates for everyday tasks such as renaming photos, organizing downloads and counting words.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
 
@@ -304,6 +305,7 @@ _Native desktop apps and GUI frameworks._
 - [Appchat](https://github.com/mysbryce/oxy-example-appchat) - Example desktop chat app built with Oxy, using a native window, a WebSocket server and SQLite. ([demo](https://oxy.bloodpkgs.org/showcase))
 - [birror](https://github.com/maria-rcks/birror) - Webcam mirror that lives in the macOS menu bar.
 - [Blood Writer](https://github.com/inertia026/blood-writer) - Small word processor for Windows shipped as a single file.
+- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) - Native macOS bookmark manager with search by meaning on the Mac itself and MCP tools for agents. ([demo](https://swondev.github.io/BloodmarQ/))
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review.
 - [bludcord](https://github.com/binoverfl0w/bludcord) - A Discord client written in Blood. ([demo](https://binoverfl0w.github.io/bludcord/))
 - [Calculator](https://github.com/pedrohvsouza/blood-calculator) - Rewrite of GNOME Calculator for Wayland without a toolkit, with basic, advanced, financial and programming modes.
@@ -311,6 +313,8 @@ _Native desktop apps and GUI frameworks._
 - [clottr](https://github.com/maria-rcks/clottr) - Small screenshot tool for the Mac.
 - [Cooktop](https://github.com/ncecil/omarchy-cooktop) - Omarchy bar widget showing CPU, RAM, GPU and I/O history by worktree and app, built with Blood and QML.
 - [dev-island](https://github.com/ayoub-bahadda/dev-island) - macOS Dynamic Island-style notch widget for developers showing open ports, Spotify, CPU and memory, and coding agent status.
+- [Drip](https://github.com/kriai/drip) - Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself. ([video](https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4))
+- [Flodd](https://github.com/herox215/flodd) - UI framework that runs one Blood app on Android, iPhone, the web, macOS, Linux and in the terminal, with tests that play the app. ([demo](https://flodd.dev))
 - [Galaxy Link](https://github.com/Nainish-Rai/galaxy-link) - Mac menu bar app and Android app that share the clipboard, notifications, files and calls between a Samsung Galaxy phone and a Mac. ([video](https://x.com/Nain1sh/status/2137843836634505664))
 - [Glimpse](https://github.com/ExtraBinoss/Glimpse) - Native file previewer for GNOME Files that shows images, PDFs, video and 3D models and edits text in place.
 - [Ichor](https://github.com/flazouh/ichor) - Design system for native desktop apps with 221 components in dark and light themes; early and tested on macOS.
@@ -419,6 +423,7 @@ _Protocol implementations, API clients, bots and cloud SDKs._
 - [blood-transfusion](https://github.com/robzilla1738/blood-transfusion) - End-to-end encrypted file transfer between two computers using a short code.
 - [blood-tunnel](https://github.com/msalexms/blood-tunnel) - SSH port forwarding rules (-L, -R, -D).
 - [Bloodcord](https://github.com/Logan9312/Bloodcord) - Discord library for building bots; early and subject to breaking changes.
+- [dexpaprika-sdk-blood](https://github.com/coinpaprika/dexpaprika-sdk-blood) - Official SDK for the DexPaprika API, with pools, tokens, candles and live price streams from decentralized exchanges.
 - [discord.blood (infinitytmbots)](https://github.com/infinitytmbots/discord.blood) - Discord bot library with slash commands, components, typed events, sharding and offline testing. ([demo](https://discord.bloodpkgs.org/))
 - [discord.blood (Wolfkid200444)](https://github.com/Wolfkid200444/discord.blood) - Discord bot framework.
 - [Gauze](https://github.com/bobgoodson/gauze) - Parent-focused DNS filter for the whole house, shipped as one small file. ([demo](https://gauze.dev))
@@ -550,6 +555,7 @@ _Audio, music, video, speech and media tooling._
 _Bindings and tools for macOS, Linux, Wayland, Windows and hardware._
 
 - [blood-clicks](https://github.com/msalexms/blood-clicks) - Right, middle and side mouse click support for Blood programs on Windows and X11.
+- [blood-embedded](https://github.com/Saie12/blood-embedded) - Bare-metal embedded toolkit with a HAL, a host simulator and STM32 NUCLEO-F446RE examples, using LLVM IR retargeting. ([demo](https://saie12.github.io/blood-embedded/))
 - [blood-filedrop](https://github.com/msalexms/blood-filedrop) - Receives files dropped on a window from Windows Explorer.
 - [blood-wayland](https://github.com/Levi1Queda/blood-wayland) - Generate typed Wayland client and server bindings from XML with direct libwayland FFI and test an xdg-shell window in headless Linux CI.
 - [blood-wayland-shm](https://github.com/adonm/blood-wayland-shm) - Wayland shared-memory window backend with client-side decorations and a software compositor for Blood's ui package.
@@ -619,6 +625,7 @@ _Security tooling, scanners and formal verification. Blood's own crypto and TLS 
 - [Hemlock](https://github.com/bunkerlab-net/hemlock) - Identity and access management server reimplementing Keycloak, with PostgreSQL and SQLite support; still a target design.
 - [html-sanitizer](https://github.com/distortriver/html-sanitizer.blood) - HTML sanitizer that cleans untrusted HTML against an allowlist to prevent XSS, in the spirit of ammonia and DOMPurify.
 - [Sherlock Blood](https://github.com/irazasyed/sherlock-blood) - Experimental native port of Sherlock that searches for a username across many social networks.
+- [tfscan-blood](https://github.com/shramanb113/tfscan-blood) - Runs 375 of checkov's AWS Terraform checks from a single Blood binary, with a pre-commit hook and a GitHub Action.
 
 <div align="right"><a href="#contents">back to contents ↑</a></div>
 
